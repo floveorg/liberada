@@ -171,15 +171,15 @@
       <div class="key">@marcflove</div>
       <div class="bio">Risas y código. Buenos Aires.</div>
       <div class="links">
-        <a class="link-icon" href="https://t.me/marcflove" target="_blank" title="Telegram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2L15 22L11 13L2 9L22 2Z"/></svg></a>
-        <a class="link-icon" href="https://github.com/marcflove" target="_blank" title="GitHub">💻</a>
-        <a class="link-icon" href="https://flove.org" target="_blank" title="Web">🌐</a>
+        <a aria-label="Telegram" class="link-icon" href="https://t.me/marcflove" target="_blank" title="Telegram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2L15 22L11 13L2 9L22 2Z"/></svg></a>
+        <a aria-label="GitHub" class="link-icon" href="https://github.com/marcflove" target="_blank" title="GitHub">💻</a>
+        <a aria-label="Web" class="link-icon" href="https://flove.org" target="_blank" title="Web">🌐</a>
         <span class="link-icon more" id="more-links" title="Más redes">+
           <span class="link-more-menu" id="more-menu">
-            <a class="link-icon" href="#" title="Instagram">📷</a>
-            <a class="link-icon" href="#" title="Mastodon">🐘</a>
-            <a class="link-icon" href="#" title="Facebook">👍</a>
-            <a class="link-icon" href="mailto:marc@liberada.net" title="Email">✉️</a>
+            <a aria-label="Instagram" class="link-icon" href="#" title="Instagram">📷</a>
+            <a aria-label="Mastodon" class="link-icon" href="#" title="Mastodon">🐘</a>
+            <a aria-label="Facebook" class="link-icon" href="#" title="Facebook">👍</a>
+            <a aria-label="Email" class="link-icon" href="mailto:marc@liberada.net" title="Email">✉️</a>
           </span>
         </span>
       </div>
@@ -480,7 +480,7 @@
             var icons = { 'Telegram': '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2L15 22L11 13L2 9L22 2Z"/></svg>', 'GitHub': '💻', 'Web': '🌐', 'Instagram': '📷', 'Mastodon': '🐘', 'Facebook': '👍', 'Email': '✉️' };
             d1.socials.forEach(function(s){
               if (!linksRow.querySelector('[data-d1="' + s.net + '"]'))
-                linksRow.insertAdjacentHTML('beforeend', '<a class="link-icon" href="' + s.url + '" target="_blank" rel="noopener" data-d1="' + s.net + '" title="' + s.net + '">' + (icons[s.net] || '🔗') + '</a>');
+                linksRow.insertAdjacentHTML('beforeend', '<a aria-label="' + s.net + '" class="link-icon" href="' + s.url + '" target="_blank" rel="noopener" data-d1="' + s.net + '" title="' + s.net + '">' + (icons[s.net] || '🔗') + '</a>');
             });
           }
           /* Aliases (v2): chips filtrables; los privados solo para el dueño. */
